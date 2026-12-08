@@ -21,6 +21,18 @@ The main objectives of this project are:
 * SQL for data extraction and querying
 * CSV or Database datasets
 
+## Local Python Environment (Windows)
+
+Create a project virtual environment and install the notebook dependencies:
+
+```powershell
+py -3.14 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+VS Code uses `.venv` as the workspace interpreter. For notebook execution, select
+the `.venv` kernel from the notebook's kernel picker.
+
 ## Dataset Description
 
 The dataset generally contains:

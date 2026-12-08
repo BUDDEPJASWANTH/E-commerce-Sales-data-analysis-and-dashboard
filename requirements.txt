@@ -1,0 +1,8 @@
+ipykernel
+matplotlib
+nbformat
+numpy
+openpyxl
+pandas
+plotly
+seaborn
